@@ -1,0 +1,57 @@
+{{!-- <div class="container p-4">
+  <div class="row">
+    <div class="col-md-4 mx-auto">
+      <div class="card text-center">
+        <div class="card-header">
+          <h3>Registro</h3>
+        </div>
+        <div class="card-body">
+          <form action="/signup" method="POST">
+            <div class="form-group m-3">
+              <input type="type" name="name" placeholder="Nombre" class="form-control" autofocus>
+            </div>
+            <div class="form-group m-3">
+              <input type="text" name="email" placeholder="Email" class="form-control">
+            </div>
+            <div class="form-group m-3">
+              <input type="password" name="password" placeholder="Password" class="form-control">
+            </div>
+            <div class="form-group m-3">
+              <button class="btn btn-primary btn-block">
+                SingIn
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div> --}}
+<link rel="stylesheet" href="css/register.css" />
+<div id="contenedor">
+  <div id="left">
+    <h1 id="titulo">BIENVENIDO DE NUEVO!</h1>
+    <p id="parrafo">Para mantenerse conectado con nosotros por favor
+      iniciar sesión con su información personal</p>
+    <a href="/signin" class="btn btn-primary">Iniciar sección</a>
+  </div>
+  <div id="right">
+    <h1 id="titulo2">Crear tu cuenta</h1>
+    <form action="/signup" method="POST">
+      <div class="form-group m-3">
+        <input  type="type" name="name" placeholder="Nombre" class="form-control" required autofocus>
+      </div>
+      <div class="form-group m-3">
+        <input type="text" name="email" placeholder="Email" class="form-control" required>
+      </div>
+      <div class="form-group m-3">
+        <input type="password" name="password" placeholder="Contraseña" class="form-control" required>
+      </div>
+      <div class="form-group m-3">
+        <button class="btn btn-primary btn-block">
+          Registrado
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
